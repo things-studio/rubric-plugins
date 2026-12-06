@@ -59,7 +59,7 @@ capturing the evidence and uploading it are different decisions.
 You cannot ask for the right checklist until you know what the site has.
 Record:
 
-- **the vertical** — one of `ecommerce marketplace ott saas corporate landing`
+- **the vertical** — one of `ecommerce marketplace ott saas corporate landing hospitality`
 - **which surfaces exist** — homepage, search, product, cart, checkout,
   account, and so on. A surface that does not exist is not a failure; it is a
   surface you will not request.
@@ -320,9 +320,10 @@ learn what the audit skipped.
 
 ## Cost
 
-The free tier is capped by **calls**, not money — 100 per rolling 24 hours per
-account, `get_checklist` included. A per-page loop over a large site will hit
-that; batch by surface instead.
+The free tier is capped by **calls**, not money — a fixed number per rolling 24 hours
+per account, `get_checklist` included; the error at the cap says when it
+resets. A per-page loop over a large site will hit that; batch by surface
+instead.
 
 Free accounts receive `issue` and `severity` on every finding. `impact`,
 `actions` and `references` are the paid fields. If the account is on the free
