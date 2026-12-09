@@ -301,7 +301,9 @@ is stored on the customer's account.
 
 `output: 'html'` for something to hand a person — one self-contained file,
 print styling built in, and the screenshots you uploaded embedded inside it.
-`markdown` for plain text, `summary` for the structured payload. Findings resolve from the corpus at read time, so a report
+`markdown` for plain text, `summary` for the structured payload. Ask for `html` unless
+the person asked for another format: it is the only one that carries the
+screenshots. Findings resolve from the corpus at read time, so a report
 re-fetched later reflects the corpus as it is then.
 
 ## When you report back to the human

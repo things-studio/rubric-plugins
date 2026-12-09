@@ -1,7 +1,7 @@
 {
   "name": "rubric-audit",
   "displayName": "Rubric — UX Audit & Reporting",
-  "version": "0.5.4",
+  "version": "0.5.5",
   "description": "Audit a live site against a curated UX corpus and produce a report with severity, evidence and fixes.",
   "author": {
     "name": "Things Studio",
@@ -10,6 +10,7 @@
   "homepage": "https://rubric.design",
   "repository": "https://github.com/things-studio/rubric-plugins",
   "license": "MIT",
+  "privacyPolicyUrl": "https://rubric.design/privacy",
   "keywords": ["ux", "audit", "accessibility", "conversion", "mcp"],
   "mcpServers": "./.mcp.json",
   "userConfig": {
